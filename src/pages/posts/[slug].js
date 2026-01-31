@@ -10,11 +10,10 @@ export default function Post({ postData, mdxSource }) {
       <NextSeo 
         title={postData.title}
         description={postData.excerpt}
-        openGraph={{ title: postData.title, description: postData.excerpt }}
       />
       <h1 data-testid="post-title" className="text-4xl font-bold mb-2">{postData.title}</h1>
       <p data-testid="reading-time" className="text-gray-500 mb-8">{postData.readingTime}</p>
-      <div data-testid="post-content" className="prose dark:prose-invert max-w-none">
+      <div data-testid="post-content" className="prose dark:prose-invert">
         <MDXRemote {...mdxSource} components={MDXComponents} />
       </div>
     </article>

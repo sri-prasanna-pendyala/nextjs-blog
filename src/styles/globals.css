@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* This helps verify if CSS is actually loading */
+body {
+  @apply transition-colors duration-500;
+}

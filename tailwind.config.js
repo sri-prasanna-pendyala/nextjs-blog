@@ -1,9 +1,13 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
+  // Use absolute-style paths to ensure Docker finds the files
   content: [
     "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./content/**/*.mdx",
   ],
-  darkMode: 'class', // Critical for Requirement 11
+  darkMode: 'class', 
   theme: {
     extend: {},
   },
